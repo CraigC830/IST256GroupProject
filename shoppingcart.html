@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>GameZone - Shopping Cart</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+          rel="stylesheet">
+
+
+    <!-- Author: Shopping Cart page (HTML, CSS, Bootstrap, JavaScript, jQuery search, AJAX) - Craig Catallo and Arbi Xhepa -->
+
+    <!-- Shared GameZone stylesheet -->
+    <link rel="stylesheet" href="style.css">
+    <!-- Cloud jQuery and AngularJS libraries -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://ajax.googleapis.com/ajax/libs/angularjs/1.8.2/angular.min.js"></script>
+</head>
+
+<body>
+    <header>
+        <div class="logo">🎮 GameZone</div>
+        <p>Your Ultimate Gaming Store</p>
+    </header>
+
+    <nav>
+        <a href="storefront.html">Home</a>
+        <a href="storefront.html#games">Games</a>
+        <a href="storefront.html#accessories">Accessories</a>
+        <a href="storefront.html#about">About</a>
+        <a href="usermanagement.html">User Management</a>
+        <a href="shoppingcart.html" aria-current="page">Shopping Cart 🛒</a>
+        <a href="product.html">Product Management</a>
+        <a href="shipping.html">Shipping Selection</a>
+        <a href="billings.html">Billing Details</a>
+        <a href="returns.html">Handle Returns</a>
+    </nav>
+
+    <main>
+        <section class="product-management-container">
+            <h1>Shopping Cart</h1>
+            <p class="intro">Add products, adjust quantities, and check out.</p>
+
+            <!-- Author: jQuery product search - Craig Catallo and Arbi Xhepa -->
+            <label for="productSearch" class="form-label">Search Products</label>
+            <div class="input-group mb-2">
+                <input type="text" id="productSearch" class="form-control" placeholder="Enter product name or ID">
+                <button type="button" id="searchButton" class="btn btn-primary">Search</button>
+            </div>
+            <div id="searchResults" class="mb-4" aria-live="polite"></div>
+
+            <label for="productSelect" class="form-label">Select a Product</label>
+            <div class="input-group mb-4">
+                <select id="productSelect" class="form-select">
+                    <option value="G001" data-name="Adventure Game" data-price="59.99">Adventure Game - $59.99</option>
+                    <option value="G002" data-name="Action Game" data-price="49.99">Action Game - $49.99</option>
+                    <option value="G003" data-name="Racing Game" data-price="39.99">Racing Game - $39.99</option>
+                    <option value="A001" data-name="Gaming Controller" data-price="39.99">Gaming Controller - $39.99</option>
+                    <option value="A002" data-name="Gaming Headset" data-price="59.99">Gaming Headset - $59.99</option>
+                    <option value="A003" data-name="Gaming Keyboard" data-price="69.99">Gaming Keyboard - $69.99</option>
+                </select>
+                <button type="button" id="addButton" class="btn btn-primary">Add</button>
+            </div>
+
+            <div class="table-responsive" id="cartTableWrapper" hidden>
+                <table id="cartTable" class="table table-dark table-striped align-middle">
+                    <thead>
+                        <tr>
+                            <th>Product ID</th>
+                            <th>Product Name</th>
+                            <th>Price</th>
+                            <th>Quantity</th>
+                            <th>Total</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+                    <tbody id="cartItems"></tbody>
+                </table>
+            </div>
+
+            <p class="text-end fs-5">
+                <strong>Total:</strong> $<span id="cartTotal">0.00</span>
+            </p>
+
+            <button type="button" id="checkoutButton" class="btn btn-primary">Checkout</button>
+
+            <div class="product-json-output">
+                <h2>Order JSON Document</h2>
+                <pre id="jsonOutput">No order submitted yet.</pre>
+            </div>
+        </section>
+    </main>
+
+    <footer class="text-center p-4">
+        <p>&copy; 2026 GameZone. All rights reserved.</p>
+    </footer>
+
+    <script src="send.js"></script>
+    <script src="shoppingcart.js"></script>
+    <script src="cartsearch.js"></script>
+
+</body>
+</html>

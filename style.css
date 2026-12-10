@@ -1,0 +1,287 @@
+
+/* ================================= */
+/* General Page Styling */
+/* ================================= */
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #312e81;
+    color: white;
+}
+
+header {
+    background-color: #1f2937;
+    text-align: center;
+    padding: 30px;
+}
+
+.logo {
+    font-size: 36px;
+    font-weight: bold;
+}
+
+header p {
+    font-size: 18px;
+}
+
+nav {
+    background-color: #374151;
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    padding: 15px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #93c5fd;
+    text-decoration: underline;
+}
+
+main {
+    padding: 30px;
+}
+
+main h1 {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.announcement {
+    background-color: #2563eb;
+    padding: 20px;
+    text-align: center;
+    border-radius: 10px;
+    margin-bottom: 30px;
+}
+
+.products {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+    margin-bottom: 50px;
+}
+
+.product-card {
+    background-color: #1f2937;
+    width: 300px;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.4);
+}
+
+.product-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.product-card h2 {
+    margin-top: 15px;
+}
+
+.product-card p {
+    color: #d1d5db;
+    line-height: 1.6;
+}
+
+#about {
+    text-align: center;
+    padding: 30px 0;
+}
+
+/* Signup page */
+.signup-container {
+    max-width: 600px;
+    margin: 30px auto;
+}
+
+.signup-card {
+    background-color: #1f2937;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.4);
+}
+
+.signup-card h2 {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.signup-card .form-label {
+    font-weight: bold;
+}
+
+.signup-card .btn {
+    background-color: #2563eb;
+    color: white;
+    font-weight: bold;
+}
+
+.signup-card .btn:hover {
+    background-color: #1d4ed8;
+}
+
+/* Product management page */
+/* CSS: [Team Member Name] */
+.product-management-container {
+    max-width: 850px;
+    margin: 30px auto;
+    padding: 30px;
+    background-color: #1f2937;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.4);
+}
+
+.product-management-container h1 {
+    color: white;
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+.product-management-container .intro {
+    color: #d1d5db;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.product-management-container .form-label {
+    color: white;
+    font-weight: bold;
+}
+
+.product-management-container .form-control,
+.product-management-container .form-select {
+    background-color: #f9fafb;
+    color: #111827;
+    border: 1px solid #9ca3af;
+}
+
+.product-management-container .form-control:focus,
+.product-management-container .form-select:focus {
+    border-color: #60a5fa;
+    box-shadow: 0 0 0 0.2rem rgba(37, 99, 235, 0.3);
+}
+
+.product-management-container .btn-primary {
+    background-color: #2563eb;
+    border-color: #2563eb;
+    font-weight: bold;
+}
+
+.product-management-container .btn-primary:hover {
+    background-color: #1d4ed8;
+}
+
+.product-management-container .btn-outline-light {
+    font-weight: bold;
+}
+
+.product-json-output {
+    margin-top: 25px;
+}
+
+.product-json-output h2 {
+    font-size: 22px;
+    margin-bottom: 15px;
+}
+
+.product-json-output pre {
+    background-color: #111827;
+    color: #93c5fd;
+    border: 1px solid #4b5563;
+    border-radius: 8px;
+    padding: 20px;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+    min-height: 80px;
+}
+
+.product-status {
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+footer {
+    background-color: #1f2937;
+    color: #d1d5db;
+}
+
+/* Responsive layout */
+@media (max-width: 600px) {
+    main {
+        padding: 15px;
+    }
+
+    .product-management-container,
+    .signup-card {
+        padding: 20px;
+        margin: 15px auto;
+    }
+
+    nav {
+        gap: 15px;
+    }
+
+    .logo {
+        font-size: 30px;
+    }
+}
+
+/* Shopping cart */
+.quantity { width: 85px; }
+
+/* Shared form pages (shipping, billing, returns, cart) */
+.product-management-container h2 {
+    font-size: 1.4rem;
+    margin: 25px 0 15px;
+}
+
+.product-management-container .required-note {
+    color: #fca5a5;
+    font-weight: bold;
+}
+
+.product-management-container .text-muted {
+    color: #d1d5db !important;
+}
+
+.product-management-container hr {
+    border-color: #4b5563;
+    opacity: 1;
+}
+
+.product-management-container pre {
+    background-color: #111827;
+    color: #93c5fd;
+    border: 1px solid #4b5563;
+    border-radius: 8px;
+    padding: 20px;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+    min-height: 80px;
+}
+
+.product-management-container .btn {
+    margin: 5px 5px 5px 0;
+}
+
+.product-management-container .btn-secondary {
+    font-weight: bold;
+}
+
+@media (max-width: 600px) {
+    .product-management-container .btn {
+        width: 100%;
+        margin: 5px 0;
+    }
+}
